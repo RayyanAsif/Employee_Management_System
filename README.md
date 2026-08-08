@@ -1,16 +1,91 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Employee Management System built with ReactJS that allows administrators to manage employees and assign tasks, while employees can view and manage their assigned tasks.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Admin
+- Admin login
+- View all employees
+- View employee task statistics
+- Create and assign tasks to employees
+- Set task title, description, date, category, and employee
+- Track task status
 
-## React Compiler
+### Employee
+- Employee login
+- View assigned tasks
+- View task details
+- Accept tasks
+- Mark tasks as completed
+- Mark tasks as failed
+- View task statistics
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Task Management
+Each task contains:
+- Title
+- Description
+- Date
+- Category
+- Assigned employee
+- Active status
+- Completed status
+- New task status
+- Failed status
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ReactJS
+- JavaScript
+- Tailwind CSS
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
+
+## 📁 Project Structure
+
+```text
+Employee_Management_System/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Auth/
+│   │   │   └── Login.jsx
+│   │   │
+│   │   ├── Dashboard/
+│   │   │   ├── AdminDashboard.jsx
+│   │   │   └── EmployeeDashboard.jsx
+│   │   │
+│   │   ├── OtherItems/
+│   │   │   ├── AllTask.jsx
+│   │   │   ├── CreateTask.jsx
+│   │   │   ├── Header.jsx
+│   │   │   ├── TaskList.jsx
+│   │   │   └── TaskNum.jsx
+│   │   │
+│   │   └── TaskList/
+│   │       ├── AcceptTask.jsx
+│   │       ├── CompleteTask.jsx
+│   │       ├── FailedTask.jsx
+│   │       └── NewTask.jsx
+│   │
+│   ├── context/
+│   │   └── AuthData.jsx
+│   │
+│   ├── utils/
+│   │   └── LocalStorage.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
