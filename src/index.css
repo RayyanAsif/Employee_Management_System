@@ -1,0 +1,28 @@
+@import "tailwindcss";
+* {
+    color: white
+}
+body{
+    background: linear-gradient(
+    to bottom right,
+    #111827, 
+    #000000, 
+    #1f2937
+);
+}
+#tasklist::-webkit-scrollbar {
+    display: none;
+}
+#AlltaskScrollBar::-webkit-scrollbar {
+    display: none;
+}
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
